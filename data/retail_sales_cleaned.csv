@@ -1,0 +1,11 @@
+Order_ID,Order_Date,Category,Product,Quantity,Unit_Price,Region,Revenue
+1001,2026-01-05,Electronics,Mouse,2,500,South,1000
+1002,2026-01-07,Home,Desk Lamp,1,900,North,900
+1003,2026-01-10,Stationery,Notebook,3,100,East,300
+1004,2026-02-02,Electronics,Keyboard,2,1200,West,2400
+1005,2026-02-08,Electronics,Mouse,4,500,South,2000
+1006,2026-02-15,Home,Desk Lamp,2,900,East,1800
+1007,2026-03-01,Stationery,Notebook,5,100,North,500
+1008,2026-03-04,Electronics,Keyboard,1,1200,West,1200
+1009,2026-03-09,Home,Desk Lamp,1,900,South,900
+1010,2026-03-12,Electronics,Mouse,3,500,North,1500
