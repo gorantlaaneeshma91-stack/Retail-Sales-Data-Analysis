@@ -60,3 +60,16 @@ Project Structure
 Conclusion
 
 This project helped me practice data cleaning, exploratory data analysis, SQL querying, Excel analysis, and data visualization.
+## Data Visualizations
+
+### 1. Revenue by Category
+![Category Revenue](charts/category_revenue.png)
+
+### 2. Monthly Sales
+![Monthly Sales](charts/monthly_sales.png)
+
+### 3. Category Contribution
+![Category Contribution](charts/category_contribution.png)
+
+### 4. Best-Selling Products
+![Best Selling Products](charts/best_selling_products.png)
