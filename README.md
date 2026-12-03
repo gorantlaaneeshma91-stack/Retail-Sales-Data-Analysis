@@ -41,3 +41,22 @@ Conclusion
 This project demonstrates how Excel, Python, and SQL can be used to analyze retail sales data and identify useful business insights.
 
 Note: This project uses a small sample dataset created for learning and practice.
+Key Findings
+
+- Total Revenue: ₹12,500
+- Total Orders: 10
+- Total Units Sold: 24
+- Top Revenue Category: Electronics
+- Best-Selling Product: Mouse
+
+Project Structure
+
+- "data/" – Original and cleaned datasets
+- "analysis/" – Python analysis notebook
+- "charts/" – Data visualization charts
+- "sql/" – SQL queries
+- "excel/" – Excel workbooks
+
+Conclusion
+
+This project helped me practice data cleaning, exploratory data analysis, SQL querying, Excel analysis, and data visualization.
